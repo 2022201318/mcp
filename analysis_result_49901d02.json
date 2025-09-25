@@ -1,0 +1,507 @@
+{
+  "analysis_id": "49901d02",
+  "timestamp": "2025-09-25T09:52:55.938056",
+  "servers_analyzed": [
+    "8.140.225.242",
+    "8.152.101.198"
+  ],
+  "complete_column_mapping": {
+    "用户ID": {
+      "description": "用户唯一标识",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "customer_id"
+      },
+      "8.152.101.198": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    "用户名": {
+      "description": "用户登录名",
+      "8.152.101.198": {
+        "table": "users",
+        "column": "username"
+      }
+    },
+    "姓名": {
+      "description": "用户真实姓名",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "client_name"
+      },
+      "8.152.101.198": {
+        "table": "users",
+        "column": "full_name"
+      }
+    },
+    "邮箱": {
+      "description": "用户邮箱地址",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "email_address"
+      },
+      "8.152.101.198": {
+        "table": "users",
+        "column": "email"
+      }
+    },
+    "联系电话": {
+      "description": "用户联系电话",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "contact_phone"
+      },
+      "8.152.101.198": {
+        "table": "users",
+        "column": "phone"
+      }
+    },
+    "注册时间": {
+      "description": "用户注册时间",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "registration_time"
+      },
+      "8.152.101.198": {
+        "table": "users",
+        "column": "registration_date"
+      }
+    },
+    "账户状态": {
+      "description": "用户账户状态",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "account_status"
+      },
+      "8.152.101.198": {
+        "table": "users",
+        "column": "status"
+      }
+    },
+    "出生日期": {
+      "description": "用户出生日期",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "birth_date"
+      }
+    },
+    "性别": {
+      "description": "用户性别",
+      "8.140.225.242": {
+        "table": "customers",
+        "column": "gender"
+      }
+    },
+    "最后登录时间": {
+      "description": "用户最后登录时间",
+      "8.152.101.198": {
+        "table": "users",
+        "column": "last_login"
+      }
+    },
+    "地址ID": {
+      "description": "地址唯一标识",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "address_id"
+      }
+    },
+    "用户ID/客户ID（地址表）": {
+      "description": "地址所属用户ID",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "user_id"
+      }
+    },
+    "地址类型": {
+      "description": "地址类型（家庭/办公）",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "address_type"
+      }
+    },
+    "街道地址": {
+      "description": "详细街道地址",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "street_address"
+      }
+    },
+    "城市": {
+      "description": "城市名称",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "city"
+      }
+    },
+    "省份": {
+      "description": "省份/州",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "state"
+      }
+    },
+    "邮编": {
+      "description": "邮政编码",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "postal_code"
+      }
+    },
+    "国家": {
+      "description": "国家",
+      "8.152.101.198": {
+        "table": "customer_addresses",
+        "column": "country"
+      }
+    },
+    "库存ID": {
+      "description": "库存唯一标识",
+      "8.140.225.242": {
+        "table": "inventory",
+        "column": "inventory_id"
+      }
+    },
+    "商品ID": {
+      "description": "商品唯一标识",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "item_id"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "product_id"
+      }
+    },
+    "供应商ID": {
+      "description": "供应商唯一标识",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "supplier_id"
+      }
+    },
+    "库存数量": {
+      "description": "当前库存数量",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "available_stock"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "stock_quantity"
+      }
+    },
+    "补货点": {
+      "description": "库存补货点",
+      "8.140.225.242": {
+        "table": "inventory",
+        "column": "reorder_point"
+      }
+    },
+    "最后补货时间": {
+      "description": "最后一次补货时间",
+      "8.140.225.242": {
+        "table": "inventory",
+        "column": "last_restocked"
+      }
+    },
+    "仓库位置": {
+      "description": "仓库具体位置",
+      "8.140.225.242": {
+        "table": "inventory",
+        "column": "warehouse_location"
+      }
+    },
+    "商品名称": {
+      "description": "商品名称",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "item_name"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "product_name"
+      }
+    },
+    "商品类别": {
+      "description": "商品类别",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "product_category"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "category"
+      }
+    },
+    "品牌/制造商": {
+      "description": "商品品牌或制造商",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "manufacturer"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "brand"
+      }
+    },
+    "零售价/价格": {
+      "description": "商品零售价或价格",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "retail_price"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "price"
+      }
+    },
+    "商品描述": {
+      "description": "商品详细描述",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "item_description"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "description"
+      }
+    },
+    "商品创建/添加时间": {
+      "description": "商品创建或添加时间",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "added_date"
+      },
+      "8.152.101.198": {
+        "table": "products",
+        "column": "created_at"
+      }
+    },
+    "商品重量": {
+      "description": "商品重量",
+      "8.140.225.242": {
+        "table": "item_catalog",
+        "column": "weight"
+      }
+    },
+    "订单ID": {
+      "description": "订单唯一标识",
+      "8.152.101.198": {
+        "table": "order_items",
+        "column": "order_id"
+      }
+    },
+    "订单客户ID": {
+      "description": "下单客户ID",
+      "8.152.101.198": {
+        "table": "orders",
+        "column": "customer_id"
+      }
+    },
+    "订单日期": {
+      "description": "订单创建日期",
+      "8.152.101.198": {
+        "table": "orders",
+        "column": "order_date"
+      }
+    },
+    "订单总金额": {
+      "description": "订单总金额",
+      "8.152.101.198": {
+        "table": "orders",
+        "column": "total_amount"
+      }
+    },
+    "订单状态": {
+      "description": "订单当前状态",
+      "8.152.101.198": {
+        "table": "orders",
+        "column": "order_status"
+      }
+    },
+    "订单收货地址": {
+      "description": "订单收货地址",
+      "8.152.101.198": {
+        "table": "orders",
+        "column": "shipping_address"
+      }
+    },
+    "订单支付方式": {
+      "description": "订单支付方式",
+      "8.152.101.198": {
+        "table": "orders",
+        "column": "payment_method"
+      }
+    },
+    "订单商品项ID": {
+      "description": "订单商品项唯一标识",
+      "8.152.101.198": {
+        "table": "order_items",
+        "column": "item_id"
+      }
+    },
+    "订单商品数量": {
+      "description": "订单商品数量",
+      "8.152.101.198": {
+        "table": "order_items",
+        "column": "quantity"
+      }
+    },
+    "订单商品单价": {
+      "description": "订单商品单价",
+      "8.152.101.198": {
+        "table": "order_items",
+        "column": "unit_price"
+      }
+    },
+    "订单商品小计": {
+      "description": "订单商品小计",
+      "8.152.101.198": {
+        "table": "order_items",
+        "column": "subtotal"
+      }
+    },
+    "交易ID": {
+      "description": "销售交易唯一标识",
+      "8.140.225.242": {
+        "table": "transaction_details",
+        "column": "transaction_id"
+      }
+    },
+    "买家ID": {
+      "description": "买家唯一标识",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "buyer_id"
+      }
+    },
+    "交易日期": {
+      "description": "交易发生日期",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "sale_date"
+      }
+    },
+    "交易总额": {
+      "description": "交易总金额",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "transaction_total"
+      }
+    },
+    "支付状态": {
+      "description": "交易支付状态",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "payment_status"
+      }
+    },
+    "收货地址": {
+      "description": "交易收货地址",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "delivery_address"
+      }
+    },
+    "支付类型": {
+      "description": "交易支付类型",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "payment_type"
+      }
+    },
+    "优惠金额": {
+      "description": "交易优惠金额",
+      "8.140.225.242": {
+        "table": "sales_transactions",
+        "column": "discount_applied"
+      }
+    },
+    "交易明细ID": {
+      "description": "交易明细唯一标识",
+      "8.140.225.242": {
+        "table": "transaction_details",
+        "column": "detail_id"
+      }
+    },
+    "交易商品ID": {
+      "description": "交易商品唯一标识",
+      "8.140.225.242": {
+        "table": "transaction_details",
+        "column": "item_id"
+      }
+    },
+    "交易商品数量": {
+      "description": "交易商品数量",
+      "8.140.225.242": {
+        "table": "transaction_details",
+        "column": "sold_quantity"
+      }
+    },
+    "交易商品售价": {
+      "description": "交易商品售价",
+      "8.140.225.242": {
+        "table": "transaction_details",
+        "column": "selling_price"
+      }
+    },
+    "交易商品小计": {
+      "description": "交易商品小计",
+      "8.140.225.242": {
+        "table": "transaction_details",
+        "column": "line_total"
+      }
+    },
+    "供应商名称": {
+      "description": "供应商名称",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "supplier_name"
+      }
+    },
+    "供应商联系人": {
+      "description": "供应商联系人姓名",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "contact_person"
+      }
+    },
+    "供应商邮箱": {
+      "description": "供应商邮箱",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "supplier_email"
+      }
+    },
+    "供应商电话": {
+      "description": "供应商联系电话",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "supplier_phone"
+      }
+    },
+    "供应商地址": {
+      "description": "供应商地址",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "supplier_address"
+      }
+    },
+    "供应商合同开始时间": {
+      "description": "供应商合同开始时间",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "contract_start"
+      }
+    },
+    "供应商合同结束时间": {
+      "description": "供应商合同结束时间",
+      "8.140.225.242": {
+        "table": "suppliers",
+        "column": "contract_end"
+      }
+    }
+  }
+}
